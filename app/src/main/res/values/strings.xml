@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Propinas</string>
+    <string name="pista">Coste del servicio</string>
+    <string name="como_estuvo">¿Qué tal estuvo el servicio?</string>
+    <string name="asombroso">Asombroso(20%)</string>
+    <string name="bueno">Bueno(18%)</string>
+    <string name="aceptable">Aceptable(15%)</string>
+    <string name="redondear_propina">¿Redondear propina?</string>
+    <string name="calcular">Calcular</string>
+    <string name="cantidad_de_propina">Cantidad de propina:</string>
+    <string name="cantidad">Cantidad de propina: %s</string>
+</resources>
